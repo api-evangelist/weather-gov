@@ -96,7 +96,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Weather Gov Agentic Access](https://apis.io/agentic-access/weather-gov/weather-gov-agentic-access/)
+- [Weather.gov Agentic Access](https://apis.io/agentic-access/weather-gov/weather-gov-agentic-access/)
 
 #### JSON Schema (107)
 
@@ -133,31 +133,31 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Weather Gov Alert Atom Entry Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-atom-entry-structure/)
-- [Weather Gov Alert Atom Feed Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-atom-feed-structure/)
-- [Weather Gov Alert Cap Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-cap-structure/)
-- [Weather Gov Alert Certainty Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-certainty-structure/)
-- [Weather Gov Alert Collection Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-geo-json-structure/)
-- [Weather Gov Alert Collection Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-json-ld-structure/)
-- [Weather Gov Alert Collection Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-structure/)
-- [Weather Gov Alert Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-geo-json-structure/)
-- [Weather Gov Alert Id Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-id-structure/)
-- [Weather Gov Alert Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-json-ld-structure/)
-- [Weather Gov Alert Message Type Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-message-type-structure/)
-- [Weather Gov Alert Severity Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-severity-structure/)
-- [Weather Gov Alert Status Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-status-structure/)
-- [Weather Gov Alert Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-structure/)
-- [Weather Gov Alert Urgency Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-urgency-structure/)
-- [Weather Gov Alert Xml Parameter Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-xml-parameter-structure/)
-- [Weather Gov Area Code Structure](https://apis.io/json-structure/weather-gov/weather-gov-area-code-structure/)
-- [Weather Gov Astronomical Data Structure](https://apis.io/json-structure/weather-gov/weather-gov-astronomical-data-structure/)
-- [Weather Gov Atsu Identifier Structure](https://apis.io/json-structure/weather-gov/weather-gov-atsu-identifier-structure/)
-- [Weather Gov Binary File Structure](https://apis.io/json-structure/weather-gov/weather-gov-binary-file-structure/)
-- [Weather Gov Center Weather Advisory Collection Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-collection-geo-json-structure/)
-- [Weather Gov Center Weather Advisory Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-geo-json-structure/)
-- [Weather Gov Center Weather Advisory Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-structure/)
-- [Weather Gov Center Weather Service Unit Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-service-unit-json-ld-structure/)
-- [Weather Gov Date Structure](https://apis.io/json-structure/weather-gov/weather-gov-date-structure/)
+- [Weather.gov Alert Atom Entry Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-atom-entry-structure/)
+- [Weather.gov Alert Atom Feed Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-atom-feed-structure/)
+- [Weather.gov Alert Cap Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-cap-structure/)
+- [Weather.gov Alert Certainty Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-certainty-structure/)
+- [Weather.gov Alert Collection Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-geo-json-structure/)
+- [Weather.gov Alert Collection Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-json-ld-structure/)
+- [Weather.gov Alert Collection Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-collection-structure/)
+- [Weather.gov Alert Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-geo-json-structure/)
+- [Weather.gov Alert Id Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-id-structure/)
+- [Weather.gov Alert Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-json-ld-structure/)
+- [Weather.gov Alert Message Type Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-message-type-structure/)
+- [Weather.gov Alert Severity Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-severity-structure/)
+- [Weather.gov Alert Status Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-status-structure/)
+- [Weather.gov Alert Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-structure/)
+- [Weather.gov Alert Urgency Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-urgency-structure/)
+- [Weather.gov Alert Xml Parameter Structure](https://apis.io/json-structure/weather-gov/weather-gov-alert-xml-parameter-structure/)
+- [Weather.gov Area Code Structure](https://apis.io/json-structure/weather-gov/weather-gov-area-code-structure/)
+- [Weather.gov Astronomical Data Structure](https://apis.io/json-structure/weather-gov/weather-gov-astronomical-data-structure/)
+- [Weather.gov Atsu Identifier Structure](https://apis.io/json-structure/weather-gov/weather-gov-atsu-identifier-structure/)
+- [Weather.gov Binary File Structure](https://apis.io/json-structure/weather-gov/weather-gov-binary-file-structure/)
+- [Weather.gov Center Weather Advisory Collection Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-collection-geo-json-structure/)
+- [Weather.gov Center Weather Advisory Geo Json Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-geo-json-structure/)
+- [Weather.gov Center Weather Advisory Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-advisory-structure/)
+- [Weather.gov Center Weather Service Unit Json Ld Structure](https://apis.io/json-structure/weather-gov/weather-gov-center-weather-service-unit-json-ld-structure/)
+- [Weather.gov Date Structure](https://apis.io/json-structure/weather-gov/weather-gov-date-structure/)
 - …and 82 more published on APIs.io
 
 #### JSON-LD (1)
@@ -176,31 +176,31 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Weather Gov Alert Atom Entry Example](https://apis.io/examples/weather-gov/weather-gov-alert-atom-entry-example/)
-- [Weather Gov Alert Atom Feed Example](https://apis.io/examples/weather-gov/weather-gov-alert-atom-feed-example/)
-- [Weather Gov Alert Cap Example](https://apis.io/examples/weather-gov/weather-gov-alert-cap-example/)
-- [Weather Gov Alert Certainty Example](https://apis.io/examples/weather-gov/weather-gov-alert-certainty-example/)
-- [Weather Gov Alert Collection Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-example/)
-- [Weather Gov Alert Collection Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-geo-json-example/)
-- [Weather Gov Alert Collection Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-json-ld-example/)
-- [Weather Gov Alert Example](https://apis.io/examples/weather-gov/weather-gov-alert-example/)
-- [Weather Gov Alert Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-alert-geo-json-example/)
-- [Weather Gov Alert Id Example](https://apis.io/examples/weather-gov/weather-gov-alert-id-example/)
-- [Weather Gov Alert Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-alert-json-ld-example/)
-- [Weather Gov Alert Message Type Example](https://apis.io/examples/weather-gov/weather-gov-alert-message-type-example/)
-- [Weather Gov Alert Severity Example](https://apis.io/examples/weather-gov/weather-gov-alert-severity-example/)
-- [Weather Gov Alert Status Example](https://apis.io/examples/weather-gov/weather-gov-alert-status-example/)
-- [Weather Gov Alert Urgency Example](https://apis.io/examples/weather-gov/weather-gov-alert-urgency-example/)
-- [Weather Gov Alert Xml Parameter Example](https://apis.io/examples/weather-gov/weather-gov-alert-xml-parameter-example/)
-- [Weather Gov Area Code Example](https://apis.io/examples/weather-gov/weather-gov-area-code-example/)
-- [Weather Gov Astronomical Data Example](https://apis.io/examples/weather-gov/weather-gov-astronomical-data-example/)
-- [Weather Gov Atsu Identifier Example](https://apis.io/examples/weather-gov/weather-gov-atsu-identifier-example/)
-- [Weather Gov Binary File Example](https://apis.io/examples/weather-gov/weather-gov-binary-file-example/)
-- [Weather Gov Center Weather Advisory Collection Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-collection-geo-json-example/)
-- [Weather Gov Center Weather Advisory Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-example/)
-- [Weather Gov Center Weather Advisory Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-geo-json-example/)
-- [Weather Gov Center Weather Service Unit Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-service-unit-json-ld-example/)
-- [Weather Gov Date Example](https://apis.io/examples/weather-gov/weather-gov-date-example/)
+- [Weather.gov Alert Atom Entry Example](https://apis.io/examples/weather-gov/weather-gov-alert-atom-entry-example/)
+- [Weather.gov Alert Atom Feed Example](https://apis.io/examples/weather-gov/weather-gov-alert-atom-feed-example/)
+- [Weather.gov Alert Cap Example](https://apis.io/examples/weather-gov/weather-gov-alert-cap-example/)
+- [Weather.gov Alert Certainty Example](https://apis.io/examples/weather-gov/weather-gov-alert-certainty-example/)
+- [Weather.gov Alert Collection Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-example/)
+- [Weather.gov Alert Collection Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-geo-json-example/)
+- [Weather.gov Alert Collection Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-alert-collection-json-ld-example/)
+- [Weather.gov Alert Example](https://apis.io/examples/weather-gov/weather-gov-alert-example/)
+- [Weather.gov Alert Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-alert-geo-json-example/)
+- [Weather.gov Alert Id Example](https://apis.io/examples/weather-gov/weather-gov-alert-id-example/)
+- [Weather.gov Alert Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-alert-json-ld-example/)
+- [Weather.gov Alert Message Type Example](https://apis.io/examples/weather-gov/weather-gov-alert-message-type-example/)
+- [Weather.gov Alert Severity Example](https://apis.io/examples/weather-gov/weather-gov-alert-severity-example/)
+- [Weather.gov Alert Status Example](https://apis.io/examples/weather-gov/weather-gov-alert-status-example/)
+- [Weather.gov Alert Urgency Example](https://apis.io/examples/weather-gov/weather-gov-alert-urgency-example/)
+- [Weather.gov Alert Xml Parameter Example](https://apis.io/examples/weather-gov/weather-gov-alert-xml-parameter-example/)
+- [Weather.gov Area Code Example](https://apis.io/examples/weather-gov/weather-gov-area-code-example/)
+- [Weather.gov Astronomical Data Example](https://apis.io/examples/weather-gov/weather-gov-astronomical-data-example/)
+- [Weather.gov Atsu Identifier Example](https://apis.io/examples/weather-gov/weather-gov-atsu-identifier-example/)
+- [Weather.gov Binary File Example](https://apis.io/examples/weather-gov/weather-gov-binary-file-example/)
+- [Weather.gov Center Weather Advisory Collection Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-collection-geo-json-example/)
+- [Weather.gov Center Weather Advisory Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-example/)
+- [Weather.gov Center Weather Advisory Geo Json Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-advisory-geo-json-example/)
+- [Weather.gov Center Weather Service Unit Json Ld Example](https://apis.io/examples/weather-gov/weather-gov-center-weather-service-unit-json-ld-example/)
+- [Weather.gov Date Example](https://apis.io/examples/weather-gov/weather-gov-date-example/)
 - …and 82 more published on APIs.io
 
 #### Collections (14)
@@ -222,37 +222,56 @@ Postman and Open Collection request collections.
 - [weather.gov Alerts Thumbnails API](https://apis.io/collections/weather-gov/open-weather-gov-thumbnails-api/)
 - [weather.gov Alerts Zones API](https://apis.io/collections/weather-gov/open-weather-gov-zones-api/)
 
-#### Governance rules (2)
+#### Overlays (13)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Weather.gov Alerts Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-alerts-api-phrasing-overlay/)
+- [Weather.gov Aviation Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-aviation-api-phrasing-overlay/)
+- [Weather.gov Glossary Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-glossary-api-phrasing-overlay/)
+- [Weather.gov Gridpoints Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-gridpoints-api-phrasing-overlay/)
+- [Weather.gov Icons Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-icons-api-phrasing-overlay/)
+- [Weather.gov Offices Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-offices-api-phrasing-overlay/)
+- [Weather.gov Points Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-points-api-phrasing-overlay/)
+- [Weather.gov Products Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-products-api-phrasing-overlay/)
+- [Weather.gov Radar Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-radar-api-phrasing-overlay/)
+- [Weather.gov Radio Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-radio-api-phrasing-overlay/)
+- [Weather.gov Stations Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-stations-api-phrasing-overlay/)
+- [Weather.gov Thumbnails Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-thumbnails-api-phrasing-overlay/)
+- [Weather.gov Zones Api Phrasing Overlay](https://apis.io/overlays/weather-gov/weather-gov-zones-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Weather.gov — jsonschema rules](https://apis.io/rules/weather-gov/weather-gov-jsonschema-spectral-rules/)
+- [Weather.gov API Rules](https://apis.io/rules/weather-gov/weather-gov-rules/)
 - [Weather.gov API Rules](https://apis.io/rules/weather-gov/weather-gov-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Weather Gov Authentication](https://apis.io/security/weather-gov/weather-gov-authentication/)
-- [Weather Gov Domain Security](https://apis.io/security/weather-gov/weather-gov-domain-security/)
+- [Weather.gov Authentication](https://apis.io/security/weather-gov/weather-gov-authentication/)
+- [Weather.gov Domain Security](https://apis.io/security/weather-gov/weather-gov-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Weather Gov Plans Pricing](https://apis.io/plans/weather-gov/weather-gov-plans-pricing/)
+- [Weather.gov Plans Pricing](https://apis.io/plans/weather-gov/weather-gov-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Weather Gov Rate Limits](https://apis.io/rate-limits/weather-gov/weather-gov-rate-limits/)
+- [Weather.gov Rate Limits](https://apis.io/rate-limits/weather-gov/weather-gov-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Weather Gov Finops](https://apis.io/finops/weather-gov/weather-gov-finops/)
+- [Weather.gov Finops](https://apis.io/finops/weather-gov/weather-gov-finops/)
 
 ## Where to find this API
 
@@ -261,23 +280,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.weather.gov/)
 - [Documentation](https://www.weather.gov/documentation/services-web-api)
 - [API reference](https://api.weather.gov/openapi.json)
+- [Support](https://www.weather.gov/help)
 - [Blog](https://www.weather.gov/news)
+- [Privacy policy](https://www.weather.gov/privacy)
 - [GitHub](https://github.com/weather-gov)
 
 ## API Evangelist rating
 
-**Kin Score 35.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.4 |
+| Contract quality | 70.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -288,7 +309,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -300,8 +321,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/weather-gov/](https://apis.io/providers/weather-gov/).
 
